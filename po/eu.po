@@ -11,7 +11,7 @@ msgid ""
 msgstr "Project-Id-Version: gitg master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gitg/issues\n"
 "POT-Creation-Date: 2026-07-01 19:10+0000\n"
-"PO-Revision-Date: 2026-08-23 08:00+0100\n"
+"PO-Revision-Date: 2026-12-28 08:00+0100\n"
 "Last-Translator: Asier Saratsua Garmendia <asiersarasua@ni.eus>\n"
 "Language-Team: Basque <librezale@librezale.eus>\n"
 "Language: eu\n"
@@ -139,11 +139,11 @@ msgstr "Bultzatzeko elkarrizketa-koadroa bultzatzean espero diren balioekin konf
 
 #: data/org.gnome.gitg.gschema.xml.in:106
 msgid "visible columns about a commit by default"
-msgstr ""
+msgstr "egikaritze bati buruzko zutabe ikusgai lehenetsiak"
 
 #: data/org.gnome.gitg.gschema.xml.in:107
 msgid "Default visible columns about commit."
-msgstr ""
+msgstr "Egikaritze bati buruzko zutabe ikusgai lehenetsiak."
 
 #: data/org.gnome.gitg.gschema.xml.in:113
 msgid "Show column headers on history view."
@@ -169,7 +169,7 @@ msgstr "Jarduerarik erakusten ez duten erreiak noiz tolestu adierazten duen ezar
 
 #: data/org.gnome.gitg.gschema.xml.in:138
 msgid "Show History in Topological Order"
-msgstr "Erakutsi Historia ordena topologikoan"
+msgstr "Erakutsi historia ordena topologikoan"
 
 #: data/org.gnome.gitg.gschema.xml.in:139
 msgid ""
@@ -187,23 +187,23 @@ msgstr "Pilako elementuak historian erakutsiko diren edo ez adierazten duen ezar
 
 #: data/org.gnome.gitg.gschema.xml.in:153
 msgid "Show Staged Changes"
-msgstr "Erakutsi gordailuko aldaketak"
+msgstr "Erakutsi prestatutako aldaketak"
 
 #: data/org.gnome.gitg.gschema.xml.in:154
 msgid ""
 "Setting that indicates whether to show a virtual item for the currently "
 "staged changes in the history."
-msgstr "Unean gordailuko aldaketentzat elementu birtual bat historian erakutsiko den edo ez adierazten duen ezarpena."
+msgstr "Unean prestatutako aldaketentzat elementu birtual bat historian erakutsiko den edo ez adierazten duen ezarpena."
 
 #: data/org.gnome.gitg.gschema.xml.in:161
 msgid "Show Unstaged Changes"
-msgstr "Erakutsi gordailutik kanpoko aldaketak"
+msgstr "Erakutsi prestaketatik kendutako aldaketak"
 
 #: data/org.gnome.gitg.gschema.xml.in:162
 msgid ""
 "Setting that indicates whether to show a virtual item for the currently "
 "unstaged changes in the history."
-msgstr "Unean gordailuan ez dauden aldaketentzat elementu birtual bat historian erakutsiko den edo ez adierazten duen ezarpena."
+msgstr "Unean prestaketatik kendutako aldaketentzat elementu birtual bat historian erakutsiko den edo ez adierazten duen ezarpena."
 
 #: data/org.gnome.gitg.gschema.xml.in:169
 msgid "Mainline Head"
@@ -424,7 +424,7 @@ msgstr "Egikaritze baten diff erakustean tabulazio-karaktere batek zenbat leku h
 msgid ""
 "Setting that determines how many lines of context (before and after) should "
 "be shown when showing the diff to be staged/unstaged in the commit area."
-msgstr "testuinguruko zenbat lerro (aurrekoak eta ondorengoak) erakutsiko diren zehazten duen ezarpena, egikaritze-arean gordailuan gordetzeko (edo gordailutik kentzeko) diff erakustean."
+msgstr "Testuinguruko zenbat lerro (aurrekoak eta ondorengoak) erakutsiko diren zehazten duen ezarpena, egikaritze-arean prestatutako (edo prestaketatik kendutako) diff-a erakustean."
 
 #: data/org.gnome.gitg.metainfo.xml.in.in:5 gitg/gitg.vala:39
 #: gitg/resources/ui/gitg-window.ui:8
@@ -473,11 +473,11 @@ msgstr "Zure egikaritzea konposatzeko konfigurazio-area"
 
 #: data/org.gnome.gitg.metainfo.xml.in.in:40
 msgid "Commit staged changes"
-msgstr "Egikaritu konfiguratutako aldaketak"
+msgstr "Egikaritu prestatutako  aldaketak"
 
 #: data/org.gnome.gitg.metainfo.xml.in.in:44
 msgid "Overview of recently used repositories"
-msgstr "Azken aldian erabilitzko biltegien ikuspegi orokorra"
+msgstr "Azken aldian erabilitako biltegien ikuspegi orokorra"
 
 #: data/org.gnome.gitg.metainfo.xml.in.in:274
 msgid "The Gitg Team"
@@ -502,81 +502,81 @@ msgstr "Sortu egikaritze berriak eta kudeatu konfigurazioko area"
 
 #: gitg/commit/gitg-commit.vala:207
 msgid "_Stage selection"
-msgstr "_Gorde hautapena gordailuan"
+msgstr "_Prestatu hautapena"
 
 #: gitg/commit/gitg-commit.vala:246
 #, c-format
 msgid "Failed to stage the removal of submodule “%s”"
-msgstr "Huts egin du “%s” azpimoduluaren kentzea gordailua konfiguratzean"
+msgstr "Huts egin du “%s” azpimoduluaren kentzea prestatzeak"
 
 #: gitg/commit/gitg-commit.vala:262
 #, c-format
 msgid "Failed to open the repository of submodule “%s” while trying to stage"
-msgstr "Huts egin du “%s” azpimoduluaren biltegia irekitzean (gordailua konfiguratzen saiatzean)"
+msgstr "Huts egin du “%s” azpimoduluaren biltegia irekitzeak hura prestatzen saiatzean"
 
 #: gitg/commit/gitg-commit.vala:277
 #, c-format
 msgid ""
 "Failed to lookup the working directory commit of submodule “%s” while trying "
 "to stage"
-msgstr "Huts egin du “%s” azpimoduluaren egikaritzearen laneko direktorioa bilatzean (gordailua konfiguratzen saiatzean)"
+msgstr "Huts egin du “%s” azpimoduluaren egikaritzearen laneko direktorioa bilatzeak hura prestatzen saiatzean"
 
 #: gitg/commit/gitg-commit.vala:290
 #, c-format
 msgid "Failed to stage the submodule “%s”"
-msgstr "Huts egin du “%s” azpimodulua konfiguratzean"
+msgstr "Huts egin du “%s” azpimodulua prestatzeak"
 
 #: gitg/commit/gitg-commit.vala:312
 #, c-format
 msgid "Failed to stage the removal of file “%s”"
-msgstr "Huts egin du “%s” fitxategia kentzea konfiguratzean"
+msgstr "Huts egin du “%s” fitxategia prestaketatik kentzeak"
 
 #: gitg/commit/gitg-commit.vala:326
 #, c-format
 msgid "Failed to stage the file “%s”"
-msgstr "Huts egin du “%s” fitxategia konfiguratzean"
+msgstr "Huts egin du “%s” fitxategia prestatzeak"
 
 #: gitg/commit/gitg-commit.vala:599
 msgid "_Unstage selection"
-msgstr "_Kendu hautapena gordailutik"
+msgstr "_Kendu hautapena prestaketatik"
 
 #: gitg/commit/gitg-commit.vala:665
 #, c-format
 msgid "Failed to unstage the removal of file “%s”"
-msgstr "Huts egin du “%s” fitxategia kentzea konfiguraziotik ezabatzean"
+msgstr "Huts egin du “%s” fitxategia kentzea prestaketatik kentzeak"
 
 #: gitg/commit/gitg-commit.vala:666
 #, c-format
 msgid "Failed to unstage the file “%s”"
-msgstr "Huts egin du “%s” fitxategia konfiguraziotik ezabatzean"
+msgstr "Huts egin du “%s” fitxategia prestaketatik kentzeak"
 
 #: gitg/commit/gitg-commit.vala:673
 #, c-format
 msgid "Failed to unstage the removal of submodule “%s”"
-msgstr "Huts egin du “%s” azpimodulua kentzea konfiguraziotik ezabatzean"
+msgstr "Huts egin du “%s” azpimoduluaren ezabatzea prestaketatik kentzeak"
 
 #: gitg/commit/gitg-commit.vala:674
 #, c-format
 msgid "Failed to unstage the submodule “%s”"
-msgstr "Huts egin du “%s” azpimodulua konfiguraziotik ezabatzean"
+msgstr "Huts egin du “%s” azpimodulua prestaketatik kentzeak"
 
 #. Populate staged items
 #: gitg/commit/gitg-commit.vala:882
 msgid "Staged"
-msgstr "Gordailuan gordea"
+msgstr "Prestatua"
 
 #: gitg/commit/gitg-commit.vala:890
 msgid "No staged files"
-msgstr "Konfiguratutako fitxategirik ez"
+msgstr "Ez dago prestatutako fitxategirik"
 
 #. Populate unstaged items
 #: gitg/commit/gitg-commit.vala:913
 msgid "Unstaged"
-msgstr "Konfiguraziotik ezabatuta"
+msgstr "Prestaketatik kendua"
 
 #: gitg/commit/gitg-commit.vala:921
 msgid "No unstaged files"
-msgstr "Konfiguraziotik ezabatutako fitxategirik ez"
+msgstr "Ez dago prestaketatik kendutako fitxategirik"
 
 #. Populate untracked items
 #: gitg/commit/gitg-commit.vala:944
@@ -638,19 +638,19 @@ msgstr "Baztertu"
 
 #: gitg/commit/gitg-commit.vala:1355
 msgid "Failed to discard selection"
-msgstr "Huts egin du hautapena baztertzean"
+msgstr "Huts egin du hautapena baztertzeak"
 
 #: gitg/commit/gitg-commit.vala:1385
 msgid "Failed to stage selection"
-msgstr "Huts egin du hautapena konfiguratzean"
+msgstr "Huts egin du hautapena prestatzeak"
 
 #: gitg/commit/gitg-commit.vala:1389
 msgid "Failed to unstage selection"
-msgstr "Huts egin du hautapena konfiguraziotik ezabatzean"
+msgstr "Huts egin du hautapena prestaketatik kentzeak"
 
 #: gitg/commit/gitg-commit.vala:1449
 msgid "Failed to discard changes"
-msgstr "Huts egin du aldaketak baztertzean"
+msgstr "Huts egin du aldaketak baztertzeak"
 
 #: gitg/commit/gitg-commit.vala:1470
 #, c-format
@@ -668,7 +668,7 @@ msgstr "Ziur zaude betiko baztertu nahi dituzula %s eta “%s” fitxategiei egi
 
 #: gitg/commit/gitg-commit.vala:1564
 msgid "Failed to delete files"
-msgstr "Huts egin du fitxategiak ezabatzean"
+msgstr "Huts egin du fitxategiak ezabatzeak"
 
 #: gitg/commit/gitg-commit.vala:1580
 msgid "Delete file"
@@ -688,21 +688,21 @@ msgstr "Ziur zaude %s eta “%s” fitxategiak betiko ezabatu nahi dituzula?"
 
 #: gitg/commit/gitg-commit.vala:1642
 msgid "_Stage changes"
-msgstr "_Konfiguratu aldaketak"
+msgstr "_Prestatu aldaketak"
 
 #: gitg/commit/gitg-commit.vala:1654
 msgid "_Unstage changes"
-msgstr "_Ezabatu aldaketak konfiguraziotik"
+msgstr "_Kendu aldaketak prestaketatik"
 
 #: gitg/commit/gitg-commit.vala:1666
 msgid "_Discard changes"
-msgstr "_Ez gorde"
+msgstr "_Baztertu aldaketak"
 
 #: gitg/commit/gitg-commit.vala:1678
 msgid "D_elete file"
 msgid_plural "D_elete files"
-msgstr[0] "_Ezabatu fitxategia"
-msgstr[1] "_Ezabatu fitxategiak"
+msgstr[0] "E_zabatu fitxategia"
+msgstr[1] "E_zabatu fitxategiak"
 
 #: gitg/commit/gitg-commit.vala:1708
 msgid "_Edit file"
@@ -711,17 +711,17 @@ msgstr "_Editatu fitxategia"
 #: gitg/gitg-action-support.vala:95
 #, c-format
 msgid "Failed to stash changes: %s"
-msgstr "Huts egin du aldaketak pilan gordetzean: %s"
+msgstr "Huts egin du aldaketak pilan gordetzeak: %s"
 
 #: gitg/gitg-action-support.vala:130
 msgid "Unstaged changes"
-msgstr "Konfiguraziotik ezabatutako aldaketak"
+msgstr "Prestaketatik kendutako aldaketak"
 
 #: gitg/gitg-action-support.vala:131
 msgid ""
 "You appear to have unstaged changes in your working directory. Would you "
 "like to stash the changes before the checkout?"
-msgstr "Badirudi konfiguraziotik kendutako aldaketak daudela zure laneko direktorioan. Nahi duzu aldaketak pilan gordetzea erauzi aurretik?"
+msgstr "Badirudi prestaketatik kendutako aldaketak daudela zure laneko direktorioan. Nahi duzu aldaketak pilan gordetzea erauzketaren aurretik?"
 
 #: gitg/gitg-action-support.vala:133
 #: gitg/gitg-commit-action-cherry-pick.vala:163
@@ -751,17 +751,17 @@ msgstr "Huts egin du egilearen xehetasunak lortzean"
 #: gitg/gitg-action-support.vala:223 gitg/gitg-ref-action-checkout.vala:88
 #, c-format
 msgid "Failed to lookup commit: %s"
-msgstr "Huts egin du egikaritua bilatzean: %s"
+msgstr "Huts egin du egikaritzea bilatzeak: %s"
 
 #: gitg/gitg-action-support.vala:255
 #, c-format
 msgid "Failed to create commit: %s"
-msgstr "Huts egin du egikariketa sortzean: %s"
+msgstr "Huts egin du egikaritzea sortzeak: %s"
 
 #: gitg/gitg-action-support.vala:277
 #, c-format
 msgid "Failed to checkout index: %s"
-msgstr "Huts egin du indizea erauztean: %s"
+msgstr "Huts egin du indizea erauzteak: %s"
 
 #: gitg/gitg-add-remote-action.vala:46
 msgid "Add a new remote…"
@@ -784,7 +784,7 @@ msgstr "berria"
 #: gitg/gitg-add-remote-action.vala:75
 #, c-format
 msgid "Failed to fetch from %s: %s"
-msgstr "Huts egin du `%s'(e)ndik eskuratzean: %s"
+msgstr "Huts egin du `%s'(e)ndik eskuratzeak: %s"
 
 #: gitg/gitg-add-remote-action.vala:78
 msgid "Failed to fetch added remote"
@@ -1020,21 +1020,21 @@ msgstr "_Ezabatu iturburuak"
 #: gitg/gitg-dash-view.vala:246
 #, c-format
 msgid "We can also %sscan your home directory%s for git repositories."
-msgstr "%szure direktorio nagusia ere eskanea%s dezakegu git biltegientzako."
+msgstr "%sZure direktorio nagusia eskaneatu%s dezakegu git biltegiak bilatzeko."
 
 #. Translators: the two %s will be used to create a link to the author dialog.
 #: gitg/gitg-dash-view.vala:249
 #, c-format
 msgid "In the mean time, you may want to %sset up your git profile%s."
-msgstr "Bitartean, %szure git profila konfiguratzea %s nahi izan dezakezu."
+msgstr "Bitartean, %szure git profila konfiguratu%s dezakezu."
 
 #: gitg/gitg-dash-view.vala:414
 msgid "Failed to clone repository"
-msgstr "Huts egin du biltegia klonatzean"
+msgstr "Huts egin du biltegia klonatzeak"
 
 #: gitg/gitg-dash-view.vala:445
 msgid "Failed to add repository"
-msgstr "Huts egin du biltegia gehitzean"
+msgstr "Huts egin du biltegia gehitzeak"
 
 #: gitg/gitg-dash-view.vala:461
 msgid "Create new repository"
@@ -1046,7 +1046,7 @@ msgstr "Sortu biltegi berria"
 msgid ""
 "The location <i>%s</i> does not appear to be a valid git repository. Would "
 "you like to initialize a new git repository at this location?"
-msgstr "<i>%s</i> kokalekua ez dirudi baliozko git biltegi bat denik. Nahi duzu git biltegi berria kokaleku horretan hasieratzea?"
+msgstr "<i>%s</i> kokalekua ez dirudi baliozko git biltegi bat denik. Nahi duzu git biltegi berria kokaleku horretan hasieratu?"
 
 #: gitg/gitg-dash-view.vala:470
 msgid "Create repository"
@@ -1054,7 +1054,7 @@ msgstr "Sortu biltegia"
 
 #: gitg/gitg-dash-view.vala:486
 msgid "Failed to create repository"
-msgstr "Huts egin du biltegia sortzean"
+msgstr "Huts egin du biltegia sortzeak"
 
 #: gitg/gitg-dash-view.vala:556
 #, c-format
@@ -1085,12 +1085,12 @@ msgstr "Erauzi “%s”"
 #: gitg/gitg-ref-action-checkout.vala:101
 #, c-format
 msgid "Failed to checkout branch: %s"
-msgstr "Huts egin du adarra erauztean: %s"
+msgstr "Huts egin du adarra erauzteak: %s"
 
 #: gitg/gitg-ref-action-checkout.vala:111
 #, c-format
 msgid "Failed to update HEAD: %s"
-msgstr "Huts egin du HEAD eguneratzean: %s"
+msgstr "Huts egin du HEAD eguneratzeak: %s"
 
 #: gitg/gitg-ref-action-checkout.vala:121
 msgid "Successfully checked out branch to working directory"
@@ -1121,7 +1121,7 @@ msgstr "Huts egin du erreferentzia kontsultatzeak"
 
 #: gitg/gitg-ref-action-create-patch.vala:46
 msgid "Create a patch from the selected reference"
-msgstr "SOrtu adabakia hautatutako erreferentziatik"
+msgstr "Sortu adabakia hautatutako erreferentziatik"
 
 #: gitg/gitg-ref-action-create-tag.vala:46
 msgid "Create a new tag at the selected reference"
@@ -1689,15 +1689,15 @@ msgstr "_Baztertu hautapena"
 msgid ""
 "The submodule is in a dirty state and has staged and/or unstaged changes "
 "that are not yet committed as shown below."
-msgstr "Azpimodulua egoera zikinean aurkitzen da, eta oraindik egikaritu gabeko aldaketak ditu gordailuan edo hortik kanpo, azpian erakusten den bezala."
+msgstr "Azpimodulua egoera zikinean aurkitzen da, eta oraindik egikaritu gabeko aldaketak ditu prestaketan edo prestaketatik kanpo, azpian erakusten den bezala."
 
 #: gitg/resources/ui/gitg-commit-submodule-diff-view.ui:50
 msgid "Staged:"
-msgstr "Gordailuan:"
+msgstr "Prestatuta:"
 
 #: gitg/resources/ui/gitg-commit-submodule-diff-view.ui:86
 msgid "Unstaged:"
-msgstr "Gordailutik kanpo:"
+msgstr "Prestaketatik kanpo:"
 
 #: gitg/resources/ui/gitg-commit-submodule-history-view.ui:26
 #: gitg/resources/ui/gitg-history-paned.ui:95
@@ -1775,7 +1775,7 @@ msgstr "Etiketa-ize_na:"
 msgid ""
 "No repositories have been added yet. To get started, you can add an existing "
 "repository or clone a new one."
-msgstr "Ez da biltegirik gehitu oraindik. Hasteko, existitzen biltegi bat gehi dezakezu, edo berri bat klonatu."
+msgstr "Ez da biltegirik gehitu oraindik. Lanean hasteko, gehitu existitzen den biltegi bat edo klonatu berri bat."
 
 #: gitg/resources/ui/gitg-edit-remote-dialog.ui:7
 msgid "Edit Remote"
@@ -2103,7 +2103,7 @@ msgstr "Be_rrabiarazi"
 
 #: gitg/resources/ui/gitg-push-dialog.ui:353
 msgid "Restart default remote reference to push to"
-msgstr ""
+msgstr "Berrabiarazi bultzadetarako erabiliko urruneko erreferentzia lehenetsia"
 
 #: gitg/resources/ui/gitg-result-dialog.ui:19
 #: gitg/resources/ui/gitg-tag-show-info-dialog.ui:20
@@ -2229,12 +2229,12 @@ msgstr "Ireki egikaritzeetarako elkarrizketa-koadroa"
 #: gitg/resources/ui/gitg-shortcuts.ui:144
 msgctxt "shortcut window"
 msgid "Stage selection"
-msgstr "Konfiguratu hautapena"
+msgstr "Prestatu hautapena"
 
 #: gitg/resources/ui/gitg-shortcuts.ui:151
 msgctxt "shortcut window"
 msgid "Unstage selection"
-msgstr "Atera hautapena konfiguraziotik"
+msgstr "Kendu hautapena prestaketatik"
 
 #: gitg/resources/ui/gitg-shortcuts.ui:158
 msgctxt "shortcut window"
